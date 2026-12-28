@@ -1,0 +1,13 @@
+/.signing/
+*.p12
+*.keystore
+*.jks
+local-pass.txt
+/.gradle/
+/.idea/
+/build/
+/app/build/
+local.properties
+*.apk
+*.idsig
+__pycache__/

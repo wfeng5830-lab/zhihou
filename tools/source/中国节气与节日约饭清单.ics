@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shared Table//Seasonal Meals 2027//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:中国节气与节日约饭清单
+BEGIN:VEVENT
+UID:food-china-20261222-01@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:冬至｜饺子和汤圆
+DESCRIPTION:冬季节气｜北方常包饺子，南方不少地方搓汤圆
+ 。\n\n可以这样约\n冬至了，晚上一起吃饺子？我再点碗
+ 汤圆。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/2023-12/22/c_1130041172.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270105-02@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:小寒｜咸肉菜饭
+DESCRIPTION:冬季节气｜南京有煮菜饭的习惯，广东一些地方
+ 吃糯米饭。\n\n可以这样约\n天冷了，去吃碗咸肉菜饭，
+ 配锅老鸭汤？
+TRANSP:TRANSPARENT
+URL:https://www.gdwsw.gov.cn/wsbl/content/post_35747.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270115-03@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:腊八节｜腊八粥
+DESCRIPTION:腊月初八｜许多人家熬腊八粥，北方有的还泡腊
+ 八蒜。\n\n可以这样约\n腊八早上一起喝粥吧，我带两份
+ 热包子。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/politics/2022-01/10/c_1128246966.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270120-04@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:大寒｜排骨年糕
+DESCRIPTION:冬季节气｜北方有些地方吃年糕，又叫“消寒糕
+ ”。\n\n可以这样约\n大寒吃年糕，去试试那家排骨年糕
+ ？
+TRANSP:TRANSPARENT
+URL:https://www.beijing.gov.cn/renwen/zt/essjq/hsjq/202209/t20220908_281146
+ 4.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270130-05@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:小年｜灶糖和涮肉
+DESCRIPTION:1月30日是腊月廿三，1月31日是腊月廿四。各地日
+ 期有别。\n腊月廿三或廿四｜北方多在廿三、南方多在廿
+ 四祭灶，常备灶糖。\n\n可以这样约\n这周末一起办年货
+ ？逛完吃顿铜锅涮肉。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/science/20250123/b667ccfa0fd442ce92d6bfb3d1e1c220/c
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270204-06@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:立春｜春饼卷合菜
+DESCRIPTION:春季节气｜吃春饼、春卷或嚼萝卜，俗称“咬春
+ ”。\n\n可以这样约\n立春了，咱们点份合菜，卷春饼吃
+ 吧。
+TRANSP:TRANSPARENT
+URL:https://www.ihchina.cn/art/detail/id/18161.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270205-07@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:除夕｜年夜饭
+DESCRIPTION:腊月廿九｜全家围坐吃年夜饭，端上鱼，取意“
+ 年年有余”。\n\n可以这样约\n今年年夜饭在家吃吧，我
+ 来做红烧鱼。
+TRANSP:TRANSPARENT
+URL:https://sc.news.cn/20250128/79150c0e8b164a3ead45024a65090412/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270206-08@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:春节｜元宝饺子
+DESCRIPTION:正月初一｜走亲访友拜年，北方一些人家包元宝
+ 形的饺子。\n\n可以这样约\n给你拜年啦！中午来家里吃
+ 元宝饺子？
+TRANSP:TRANSPARENT
+URL:https://www.bjhr.gov.cn/zt/2026gdn/ns/202602/t20260222_4533441.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270210-09@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:破五｜酸菜饺子
+DESCRIPTION:正月初五｜北方有吃饺子的传统，东北常用酸菜
+ 做馅。\n\n可以这样约\n好久没聚了，初五一起吃酸菜馅
+ 饺子？
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/2023-01/26/c_1129314064.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270212-10@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:人日｜潮汕七样羹
+DESCRIPTION:正月初七｜潮汕人用七种菜煮成一锅“七样羹”
+ 。\n\n可以这样约\n初七来吃潮汕菜吧，点碗七样羹尝尝
+ 。
+TRANSP:TRANSPARENT
+URL:https://www.gdlonghu.gov.cn/lh/zjlh/mswh/content/post_2024946.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270219-11@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:雨水｜海带炖猪蹄
+DESCRIPTION:春季节气｜川西有带罐罐肉回娘家的习俗，常炖
+ 猪蹄和海带。\n\n可以这样约\n周五一起回家吃饭吧，我
+ 炖海带猪蹄。
+TRANSP:TRANSPARENT
+URL:https://www.ihchina.cn/art/detail/id/18161.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270220-12@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:元宵节｜汤圆和元宵
+DESCRIPTION:正月十五｜赏灯猜谜，北方多滚元宵，南方多包
+ 汤圆。\n\n可以这样约\n周六去看花灯？先吃碗黑芝麻汤
+ 圆。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/politics/2023-02/05/c_1129337929.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270306-13@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:惊蛰｜小吊梨汤
+DESCRIPTION:春季节气｜有些地方在惊蛰这天吃梨。\n\n可以
+ 这样约\n周末去吃烤肉吧，饭后一起喝小吊梨汤。
+TRANSP:TRANSPARENT
+URL:https://www.ciae.com.cn/Uploads/nybwg/nybl/essjq/jqkp/kpwz13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270309-14@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:龙抬头｜龙须面
+DESCRIPTION:二月初二｜剃“龙头”，华北一带还把面条叫作
+ 龙须面。\n\n可以这样约\n二月二，午休一起去吃碗龙须
+ 面？
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/politics/20240311/6a4eb222059b44dbb23c025b0334da4e/
+ c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270321-15@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:春分｜春菜鱼片汤
+DESCRIPTION:春季节气｜岭南一些地方采春菜，配鱼片煮成春
+ 汤。\n\n可以这样约\n春分去吃顺德菜吧，点个春菜鱼片
+ 汤。
+TRANSP:TRANSPARENT
+URL:https://www.zjskw.gov.cn/art/2024/8/15/art_1229556995_60175.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270404-16@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:寒食节｜踏青凉面
+DESCRIPTION:清明前一日｜旧时有禁火、吃冷食的习俗，也有
+ 祭扫之俗。\n\n可以这样约\n周日去踏青吗？我带凉面和
+ 卤牛肉。
+TRANSP:TRANSPARENT
+URL:https://liveun.news.cn/2022/solar_terms/pure_brightness.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270405-17@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:清明｜青团和春茶
+DESCRIPTION:节气与节日｜人们祭扫、踏青，江南有吃青团的
+ 习俗。\n\n可以这样约\n家里忙完一起喝杯茶？我带了豆
+ 沙青团。
+TRANSP:TRANSPARENT
+URL:https://www.ciae.com.cn/Uploads/nybwg/nybl/essjq/jqkp/kpwz13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270409-18@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:壮族三月三｜五色糯米饭
+DESCRIPTION:三月初三｜广西壮族过节唱山歌，蒸五色糯米饭
+ 。\n\n可以这样约\n周五去吃广西菜吧，试试五色糯米饭
+ 。
+TRANSP:TRANSPARENT
+URL:https://www.gx.news.cn/20240409/25d771904f8e454a89dcd91570c8bfa6/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270420-19@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:谷雨｜香椿炒蛋
+DESCRIPTION:春季节气｜南方有采谷雨茶的习俗，北方有些地
+ 方吃香椿。\n\n可以这样约\n还赶得上香椿，晚上一起吃
+ 香椿炒蛋？
+TRANSP:TRANSPARENT
+URL:https://www.ciae.com.cn/Uploads/nybwg/nybl/essjq/jqkp/kpwz13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270506-20@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:立夏｜蚕豆和立夏蛋
+DESCRIPTION:夏季节气｜江南有吃立夏蛋、尝三鲜的习俗，各
+ 地三鲜不同。\n\n可以这样约\n立夏尝鲜吧，点份葱油蚕
+ 豆，再来碗酒酿。
+TRANSP:TRANSPARENT
+URL:https://www.ihchina.cn/art/detail/id/18161.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270521-21@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:小满｜凉拌苦菜
+DESCRIPTION:夏季节气｜小满时节苦菜茂盛，民间有尝苦菜的
+ 习俗。\n\n可以这样约\n周五去吃农家菜？点盘凉拌苦菜
+ 配走地鸡。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/politics/2022-05/21/c_1128670784.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270606-22@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:芒种｜青梅饮和烤翅
+DESCRIPTION:夏季节气｜南方青梅陆续成熟，有些地方把酸梅
+ 煮来吃。\n\n可以这样约\n周日来家里做青梅饮？我再烤
+ 盘鸡翅。
+TRANSP:TRANSPARENT
+URL:https://www.hzzx.gov.cn/cshz/content/2025-06/05/content_9010179.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270609-23@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:端午节｜咸甜粽子
+DESCRIPTION:五月初五｜包粽子、看龙舟，各地粽子的馅料和
+ 包法不同。\n\n可以这样约\n我带鲜肉粽，你带蜜枣粽，
+ 中午换着尝？
+TRANSP:TRANSPARENT
+URL:https://www.beijing.gov.cn/renwen/zt/wmdjr/dwj/202306/t20230625_3143951
+ .html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270621-24@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:夏至｜麻酱凉面
+DESCRIPTION:夏季节气｜不少地方吃夏至面，北方常见过水凉
+ 面。\n\n可以这样约\n今天夏至，午饭去吃碗麻酱凉面吧
+ 。
+TRANSP:TRANSPARENT
+URL:https://www.ciae.com.cn/Uploads/nybwg/nybl/essjq/jqkp/kpwz13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270707-25@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:小暑｜新米饭
+DESCRIPTION:夏季节气｜一些稻作地区用新米煮饭，叫作“食
+ 新”。\n\n可以这样约\n晚上来吃新米饭？我做番茄炒蛋
+ 和小炒肉。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/politics/2022-07/07/c_1128812022.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270720-26@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:头伏｜三鲜饺子
+DESCRIPTION:初伏首日｜北方有入伏吃饺子的习惯，入伏日按
+ 庚日推算。\n\n可以这样约\n今天入伏，下班去吃盘三鲜
+ 饺子？
+TRANSP:TRANSPARENT
+URL:https://www.xiongan.gov.cn/2020-08/15/c_1210753930.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270723-27@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:大暑｜烧仙草
+DESCRIPTION:夏季节气｜广东部分地区吃仙草，山东一些地方
+ 喝羊肉汤。\n\n可以这样约\n这么热，晚饭后一起去吃碗
+ 烧仙草吧。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/culture/2023-07/23/c_1129764195.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270730-28@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:二伏｜炸酱面
+DESCRIPTION:中伏首日｜北方有“头伏饺子二伏面”的说法。
+ \n\n可以这样约\n二伏吃面，午饭去吃炸酱面？加双份菜
+ 码。
+TRANSP:TRANSPARENT
+URL:https://www.xiongan.gov.cn/2020-08/15/c_1210753930.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270808-29@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:立秋与七夕｜烤肉和巧果
+DESCRIPTION:节气与七月初七｜立秋吃肉“贴秋膘”，七夕乞
+ 巧、吃巧果。\n\n可以这样约\n七夕赶上立秋，晚上吃烤
+ 肉，饭后分巧果？
+TRANSP:TRANSPARENT
+URL:https://www.ciae.com.cn/Uploads/nybwg/nybl/essjq/jqkp/kpwz13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270809-30@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:末伏｜烙饼摊鸡蛋
+DESCRIPTION:末伏首日｜北方一些地方末伏吃烙饼，配摊鸡蛋
+ 。\n\n可以这样约\n早餐一起吃烙饼卷鸡蛋吧，再加根油
+ 条。
+TRANSP:TRANSPARENT
+URL:https://www.xiongan.gov.cn/2020-08/15/c_1210753930.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270823-31@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:处暑｜烤鸭
+DESCRIPTION:秋季节气｜民间有处暑吃鸭的习惯，老北京有百
+ 合鸭。\n\n可以这样约\n处暑吃鸭，晚上凑四个人点只烤
+ 鸭？
+TRANSP:TRANSPARENT
+URL:https://dxs.moe.gov.cn/zx/a/xyh_xyh_qqhrdx/210902/1726814.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270908-32@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:白露｜龙眼和茶
+DESCRIPTION:秋季节气｜福州有吃龙眼的习俗，也有地方喝白
+ 露茶。\n\n可以这样约\n我买了新鲜龙眼，下午一起泡壶
+ 茶？
+TRANSP:TRANSPARENT
+URL:https://www.fuzhou.gov.cn/zgfzzt/swjw/fzwj/jkkp/202409/t20240909_489052
+ 0.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270915-33@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:中秋节｜团圆饭和月饼
+DESCRIPTION:八月十五｜家人团聚，赏月时把月饼切开分着吃
+ 。\n\n可以这样约\n中秋来家里吃饭吧，带块你最爱的月
+ 饼。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/politics/yw/2020zqzt/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20270923-34@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:秋分｜鱼片火锅
+DESCRIPTION:秋季节气｜岭南部分地区把秋菜和鱼片煮在一起
+ ，叫秋汤。\n\n可以这样约\n秋分了，去吃鱼片火锅？多
+ 点一份青菜。
+TRANSP:TRANSPARENT
+URL:https://www.kflz.gov.cn/sitesources/lysjwjcw/page_pc/xcjy/wh/article440
+ 63eb680c247798359884e21b409ce.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20271008-35@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:寒露与重阳｜螃蟹和重阳糕
+DESCRIPTION:节气与九月初九｜寒露时兴尝蟹，重阳登高敬老
+ 、吃重阳糕。\n\n可以这样约\n陪爸妈登高吧，回来吃螃
+ 蟹，带盒重阳糕。
+TRANSP:TRANSPARENT
+URL:https://www.ym.gov.cn/ymxzfxxgk/zhxxqx/20231019/1480995.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20271023-36@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:霜降｜鲜柿子和农家菜
+DESCRIPTION:秋季节气｜霜降前后柿子成熟，正是尝鲜的时节
+ 。\n\n可以这样约\n周六去摘柿子吗？中午在附近吃农家
+ 菜。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/20241023/6d4346320cad403497a0d4f988c5bd36/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20271107-37@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:立冬｜羊肉锅
+DESCRIPTION:冬季节气｜民间有“补冬”的习俗，有人吃饺子
+ 、喝羊汤。\n\n可以这样约\n周日立冬，约顿羊肉锅？我
+ 来订位。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/20241107/eb00c635fb0c474fa45cddd35f9fa8cc/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20271122-38@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:小雪｜红糖糍粑
+DESCRIPTION:冬季节气｜四川多地在小雪前后打糍粑、腌腊肉
+ 。\n\n可以这样约\n下班去吃川菜吧，给红糖糍粑留点肚
+ 子。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/ci/20241122/2770a0e1f47f4f5e9e986324aa27fbd6/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20271207-39@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:大雪｜腊味煲仔饭
+DESCRIPTION:冬季节气｜南京有“小雪腌菜，大雪腌肉”的老
+ 话。\n\n可以这样约\n想吃腊味煲仔饭了，一起去分锅巴
+ ？
+TRANSP:TRANSPARENT
+URL:https://dfz.nanjing.gov.cn/gzdt/202412/t20241206_5027117.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-china-20271222-40@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:冬至｜四川羊肉汤
+DESCRIPTION:冬季节气｜四川不少家庭冬至喝羊肉汤，围桌过
+ 冬。\n\n可以这样约\n今年冬至换个吃法，来我家喝羊肉
+ 汤吧。
+TRANSP:TRANSPARENT
+URL:https://www.news.cn/politics/2023-12/21/c_1130039703.htm
+END:VEVENT
+END:VCALENDAR

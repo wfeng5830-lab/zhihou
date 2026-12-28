@@ -1,0 +1,385 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shared Table//Seasonal Meals 2027//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:世界各地节日约饭清单
+BEGIN:VEVENT
+UID:food-world-20261224-01@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:日本 · 平安夜｜炸鸡和蛋糕
+DESCRIPTION:日本｜圣诞前后，朋友相聚吃炸鸡、切蛋糕已很
+ 常见。\n\n可以这样约\n平安夜来个日式吃法？你选蛋糕
+ ，我买炸鸡。
+TRANSP:TRANSPARENT
+URL:https://www.japan.travel/en/blog/finding-new-traditions-with-christmas-
+ and-new-year-s-eve-in-japan/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20261231-02@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:西班牙 · 跨年夜｜海鲜饭和葡萄
+DESCRIPTION:西班牙｜午夜钟响十二下，人们按习惯吃十二颗
+ 葡萄。\n\n可以这样约\n跨年一起吃西班牙海鲜饭？我给
+ 大家带葡萄。
+TRANSP:TRANSPARENT
+URL:https://www.spain.info/en/discover-spain/new-years-eve-spain/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270101-03@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:日本 · 元旦｜年糕杂煮
+DESCRIPTION:日本｜家人分享御节料理，常配一碗有年糕的杂
+ 煮汤。\n\n可以这样约\n新年第一顿去吃日料吧，尝尝年
+ 糕杂煮。
+TRANSP:TRANSPARENT
+URL:https://www.japan.travel/en/sg/story/new-year-food-traditions/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270106-04@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:墨西哥 · 三王节｜国王面包
+DESCRIPTION:墨西哥｜分享王冠形面包，切到小人偶的人2月2
+ 日请客。\n\n可以这样约\n今晚分面包，谁抽中签，二月
+ 二号就谁请？
+TRANSP:TRANSPARENT
+URL:https://www.gob.mx/agricultura%7Cdgsiap/articulos/la-tradicion-de-la-ro
+ sca-de-reyes
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270125-05@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:英国 · 彭斯之夜｜哈吉斯羊杂布丁
+DESCRIPTION:英国 · 苏格兰｜人们朗诵诗作，吃哈吉斯羊杂
+ 布丁纪念诗人彭斯。\n\n可以这样约\n找家英式餐馆吃晚
+ 饭？一人带一首喜欢的诗。
+TRANSP:TRANSPARENT
+URL:https://www.visitscotland.com/things-to-do/events/burns-night
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270129-06@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:阿根廷 · 每月29日｜意式面疙瘩
+DESCRIPTION:阿根廷｜有些家庭每月29日吃意式面疙瘩，盘下
+ 压钱求好运。\n\n可以这样约\n又到29号，今晚去意餐厅吃
+ 土豆面疙瘩？\n\n每个有29日的月份都可以约，日历只选
+ 了1月。
+TRANSP:TRANSPARENT
+URL:https://turismo.buenosaires.gob.ar/es/article/historia-de-la-cocina-por
+ te%C3%B1a?page=16
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270202-07@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:法国 · 圣烛节｜可丽饼
+DESCRIPTION:法国｜不少家庭摊可丽饼，还有一手握硬币翻饼
+ 的习俗。\n\n可以这样约\n下班来摊可丽饼吧，先吃火腿
+ 芝士再吃草莓。
+TRANSP:TRANSPARENT
+URL:https://www.france.fr/fr/article/5-minutes-pour-tout-savoir-sur-les-cre
+ pes-bretonnes/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270202-08@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:墨西哥 · 圣烛节｜墨西哥玉米粽
+DESCRIPTION:墨西哥｜三王节分到人偶的人，按习俗请大家吃
+ 玉米粽。\n\n可以这样约\n上回分面包的约定还算数吧？
+ 今晚吃玉米粽！
+TRANSP:TRANSPARENT
+URL:https://edomex.gob.mx/dia-de-reyes
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270209-09@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:英国 · 煎饼日｜柠檬薄煎饼
+DESCRIPTION:英国｜大斋期前的星期二吃薄煎饼，常配柠檬汁
+ 和糖。\n\n可以这样约\n下午一起吃薄煎饼？试试柠檬撒
+ 糖的。
+TRANSP:TRANSPARENT
+URL:https://www.historic-uk.com/CultureUK/Pancake-Day/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270303-10@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:日本 · 女儿节｜散寿司和蛤蜊汤
+DESCRIPTION:日本｜摆人偶过节，餐桌上常见散寿司和蛤蜊清
+ 汤。\n\n可以这样约\n女儿节去吃日料吧，分一份散寿司
+ 怎么样？
+TRANSP:TRANSPARENT
+URL:https://ouchidewashoku.maff.go.jp/pdf/training/washoku_training_text.pd
+ f#page=39
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270314-11@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:美国 · 圆周率日｜苹果派
+DESCRIPTION:美国｜英文里 pi 和 pie 同音，于是有人切馅饼庆
+ 祝。\n\n可以这样约\n周日正好是3月14日，一起分个苹果
+ 派？
+TRANSP:TRANSPARENT
+URL:https://www.exploratorium.edu/pi/guide-celebrating-pi-day
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270321-12@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:伊朗 · 诺鲁孜节｜香草饭配鱼
+DESCRIPTION:伊朗｜春分前后迎新年，一道代表菜是香草拌饭
+ 配鱼。\n\n可以这样约\n春天到了，去波斯餐厅尝尝香草
+ 饭配烤鱼？
+TRANSP:TRANSPARENT
+URL:https://www.smithsonianmag.com/arts-culture/feasting-for-the-iranian-ne
+ w-year-83200638/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270329-13@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:意大利 · 复活节翌日｜意式野餐
+DESCRIPTION:意大利｜复活节后的星期一，亲友常带上食物郊
+ 游野餐。\n\n可以这样约\n午休去公园野餐？我带意式三
+ 明治，你带水果。
+TRANSP:TRANSPARENT
+URL:https://www.italia.it/en/italy/things-to-do/easter-monday-picnic-in-ita
+ ly-locations
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270413-14@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:泰国 · 宋干节｜泰式冰水饭
+DESCRIPTION:泰国｜泰历新年正值炎夏，常吃茉莉花香的冰水
+ 饭。\n\n可以这样约\n今晚约泰国菜？看看有没有茉莉冰
+ 水饭。
+TRANSP:TRANSPARENT
+URL:https://guide.michelin.com/th/en/article/features/what-is-khao-chae-son
+ gkran
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270414-15@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:韩国 · 黑色情人节｜韩式炸酱面
+DESCRIPTION:韩国｜一些单身朋友相约穿黑衣，吃韩式炸酱面
+ 。\n\n可以这样约\n今晚一起去吃韩式炸酱面？再拼份糖
+ 醋肉。
+TRANSP:TRANSPARENT
+URL:https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=200941
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270501-16@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:芬兰 · 五一节｜芬兰野餐
+DESCRIPTION:芬兰｜人们在公园野餐，吃网状炸甜饼，喝西玛
+ 饮料。\n\n可以这样约\n五一去草地野餐吧，我带甜甜圈
+ 和柠檬水。
+TRANSP:TRANSPARENT
+URL:https://toolbox.finland.fi/seasons-destinations/happy-1st-may/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270517-17@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:挪威 · 宪法日｜热狗和冰淇淋
+DESCRIPTION:挪威｜孩子们参加游行，热狗和冰淇淋是节日人
+ 气小吃。\n\n可以这样约\n今天来份挪威式加餐？我请热
+ 狗，你请冰淇淋。
+TRANSP:TRANSPARENT
+URL:https://www.visitnorway.com/typically-norwegian/norways-national-day/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270612-18@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:葡萄牙 · 圣安东尼节前夜｜烤沙丁鱼
+DESCRIPTION:葡萄牙 · 里斯本｜12日至13日街区办庆典，边听
+ 音乐边吃烤沙丁鱼。\n\n可以这样约\n周六约个海鲜烧烤
+ 吧，点一盘烤沙丁鱼。
+TRANSP:TRANSPARENT
+URL:https://www.visitportugal.com/en/content/popular-saints-festivals
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270625-19@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:瑞典 · 仲夏节前夜｜土豆沙拉和草莓
+DESCRIPTION:瑞典｜人们戴花环跳舞，聚餐吃腌鲱鱼、新土豆
+ 和草莓。\n\n可以这样约\n天黑得晚，带土豆沙拉和草莓
+ 去看日落？
+TRANSP:TRANSPARENT
+URL:https://visitsweden.com/what-to-do/culture-history-and-art/swedish-trad
+ itions/midsummer-tradition/midsummer/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270628-20@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:秘鲁 · 酸橘汁腌鱼日｜酸橘汁腌鱼
+DESCRIPTION:秘鲁｜当地为用青柠汁拌腌鲜鱼的名菜专设纪念
+ 日。\n\n可以这样约\n今天去试试秘鲁菜？点份招牌酸橘
+ 汁腌鱼。
+TRANSP:TRANSPARENT
+URL:https://www.peru.travel/stories/gastronomic-calendar-learn-about-the-mo
+ st-important-dates-in-peruvian-cuisine
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270704-21@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:美国 · 独立日｜美式烧烤
+DESCRIPTION:美国｜不少人和家人朋友在户外烧烤，边烤边聊
+ 。\n\n可以这样约\n周日来家烧烤？我备肉，你们带喜欢
+ 的菜。
+TRANSP:TRANSPARENT
+URL:https://blogs.loc.gov/inside_adams/2010/07/for-the-love-of-barbecue/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270814-22@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:瑞典 · 八月聚会（自选日）｜小龙虾
+DESCRIPTION:瑞典 · 自选日｜常在八月聚餐吃莳萝煮小龙虾
+ ，没有固定日期。\n\n可以这样约\n这个周六剥虾吗？一
+ 盆蒜蓉，一盆十三香。\n\n8月14日仅作约饭示例，可换成
+ 八月的其他日子。
+TRANSP:TRANSPARENT
+URL:https://visitsweden.com/what-to-do/culture-history-and-art/swedish-trad
+ itions/crayfish-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270918-23@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:德国 · 啤酒节开幕｜德式烤鸡和碱水面包
+DESCRIPTION:德国 · 慕尼黑｜节庆持续到10月3日，烤鸡和碱
+ 水扭结面包很常见。\n\n可以这样约\n周六去德餐厅吧，
+ 分一只烤鸡，加份碱水面包。\n\n慕尼黑啤酒节举办时间
+ 为2027年9月18日至10月3日。
+TRANSP:TRANSPARENT
+URL:https://www.oktoberfest.de/en/information/oktoberfest-opening-times/ope
+ ning-hours-munich-oktoberfest
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20270924-24@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:南非 · 遗产日｜南非式烧烤
+DESCRIPTION:南非｜这天庆祝多元文化，有些人围着烤架办烧
+ 烤聚会。\n\n可以这样约\n周五下班烤肉吧，每人带一样
+ 家乡味。
+TRANSP:TRANSPARENT
+URL:https://www.gov.za/nso/about-sa/public-holidays
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20271011-25@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:加拿大 · 感恩节｜丰收晚餐
+DESCRIPTION:加拿大｜十月第二个星期一过节，亲友围桌分享
+ 丰收大餐。\n\n可以这样约\n今晚来吃烤鸡和南瓜吧，聊
+ 聊今年的好事。
+TRANSP:TRANSPARENT
+URL:https://our-languages.canada.ca/en/quiz/thanksgiving-feast-eng
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20271025-26@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:世界意面日｜双色意面
+DESCRIPTION:多国 · 美食日｜每年这天，意面爱好者分享各
+ 地的意面做法。\n\n可以这样约\n今天约意面吧，红酱、
+ 青酱各点一份换着吃。
+TRANSP:TRANSPARENT
+URL:https://internationalpasta.org/news/world-pasta-day-2026-recipes-around
+ -the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20271029-27@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:印度 · 排灯节｜咖喱烤饼和拉杜
+DESCRIPTION:印度 · 新德里｜亲友互赠甜食，常见拉杜甜球
+ ，各地庆祝日有差异。\n\n可以这样约\n周五去吃印度菜
+ 吧，咖喱配烤饼，再尝拉杜。
+TRANSP:TRANSPARENT
+URL:https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/
+ diwali
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20271125-28@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:美国 · 感恩节｜烤火鸡和派
+DESCRIPTION:美国｜十一月第四个星期四，常见烤火鸡、蔓越
+ 莓和派。\n\n可以这样约\n这顿我请，想谢谢你今年帮我
+ 的忙。吃烤火鸡？
+TRANSP:TRANSPARENT
+URL:https://www.loc.gov/classroom-materials/thanksgiving/
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20271225-29@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:澳大利亚 · 圣诞节｜烤虾和羊排
+DESCRIPTION:澳大利亚｜南半球正值夏天，有人在海边吃虾、
+ 烤羊排。\n\n可以这样约\n周六来顿澳式圣诞午餐？大虾
+ 和羊排一起烤。
+TRANSP:TRANSPARENT
+URL:https://www.australia.com/en-gb/facts-and-planning/about-australia/ever
+ yday-aussie-things-to-try.html
+END:VEVENT
+BEGIN:VEVENT
+UID:food-world-20271231-30@shared-table.local
+DTSTAMP:20261221T161547Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:意大利 · 跨年夜｜香肠配小扁豆
+DESCRIPTION:意大利｜跨年餐常吃猪肉香肠配小扁豆，寓意来
+ 年富足。\n\n可以这样约\n今年最后一顿去吃意餐吧，试
+ 试香肠炖扁豆。
+TRANSP:TRANSPARENT
+URL:https://www.italia.it/en/italy/things-to-do/new-year-traditions-in-ital
+ y
+END:VEVENT
+END:VCALENDAR
